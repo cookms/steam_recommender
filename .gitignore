@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local data: keep directories, sample fixtures may be tracked
+data/raw/**
+data/interim/**
+data/processed/**
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!data/sample/**
+
+# Generated artifacts
+artifacts/models/**
+artifacts/mappings/**
+artifacts/metrics/**
+!artifacts/models/.gitkeep
+!artifacts/mappings/.gitkeep
+!artifacts/metrics/.gitkeep
+reports/figures/**
+!reports/figures/.gitkeep

@@ -1,0 +1,4 @@
+evaluation:
+  # Final ranking metrics and split policy are defined in later passes.
+  k_values: [5, 10, 20]
+  random_state: 42
