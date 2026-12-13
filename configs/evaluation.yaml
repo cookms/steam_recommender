@@ -1,4 +1,11 @@
 evaluation:
-  # Final ranking metrics and split policy are defined in later passes.
   k_values: [5, 10, 20]
   random_state: 42
+  validation_items: 1
+  test_items: 1
+  min_user_engaged: 5
+  min_train_engaged: 3
+  min_item_train_users: 5
+  dataset_dir: data/processed/evaluation
+  output_dir: reports/evaluation
+  protocol: held_out_library

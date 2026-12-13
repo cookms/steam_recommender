@@ -1,0 +1,28 @@
+# Synthetic contract demonstration; this is not a sample of the real dataset.
+output_dir: ../data/interim
+user_id_kind: anonymized
+user_id_evidence: Synthetic opaque identifiers, including a leading-zero and large numeric ID.
+playtime_unit: minutes
+playtime_unit_evidence: Synthetic fixture values are defined in minutes.
+sources:
+  users:
+    path: ../data/sample/users.csv
+    columns:
+      User ID: user_id
+  games_source:
+    path: ../data/sample/games.csv
+    columns:
+      App ID: app_id
+      Game Name: name
+  ownerships:
+    path: ../data/sample/ownerships.csv
+    columns:
+      User ID: user_id
+      App ID: app_id
+      Lifetime Minutes: playtime_forever
+      Last Two Weeks: playtime_recent
+  friendships:
+    path: ../data/sample/friendships.csv
+    columns:
+      User ID: user_id
+      Friend ID: friend_user_id

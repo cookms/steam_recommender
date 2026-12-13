@@ -1,0 +1,332 @@
+{
+  "artifact_validation_roundtrip_exact": true,
+  "catalog_items": 27201,
+  "coverage_definition": "distinct recommended items at K / fixed training catalog size",
+  "fit_input_sha256": "a423ddff172ddf97cc6477c5d32c65115854c0b93d1e54903d61fe8404ad191b",
+  "history_scope": "training catalog only; same signal as cosine input",
+  "protocol": "held_out_library",
+  "resources": {
+    "log_playtime": {
+      "dense_block_bytes": 27853824,
+      "dense_similarity_bytes_avoided": 5919155208,
+      "fit_seconds": 90.91541960000177,
+      "history_nnz": 12867791,
+      "similarity_nnz": 2720100,
+      "sparse_array_bytes": 187480760,
+      "validation_seconds": 29.347027399984654
+    },
+    "ownership": {
+      "dense_block_bytes": 27853824,
+      "dense_similarity_bytes_avoided": 5919155208,
+      "fit_seconds": 213.89239579997957,
+      "history_nnz": 23807549,
+      "similarity_nnz": 2720100,
+      "sparse_array_bytes": 318757856,
+      "validation_seconds": 33.44872759998543
+    },
+    "played": {
+      "dense_block_bytes": 27853824,
+      "dense_similarity_bytes_avoided": 5919155208,
+      "fit_seconds": 90.89488059998257,
+      "history_nnz": 12867791,
+      "similarity_nnz": 2720100,
+      "sparse_array_bytes": 187480760,
+      "validation_seconds": 29.007229300012114
+    }
+  },
+  "results": {
+    "log_playtime": {
+      "validation": {
+        "held_out_positives": 73084,
+        "metrics": {
+          "10": {
+            "coverage": 0.11411345171133415,
+            "hit_rate": 0.18764709101855398,
+            "map": 0.08534554824064058,
+            "ndcg": 0.10930915935923888,
+            "precision": 0.018764709101853322,
+            "recall": 0.18764709101855398
+          },
+          "20": {
+            "coverage": 0.16238373589206279,
+            "hit_rate": 0.2581549997263423,
+            "map": 0.09016924577724829,
+            "ndcg": 0.1270492924121734,
+            "precision": 0.01290774998631287,
+            "recall": 0.2581549997263423
+          },
+          "5": {
+            "coverage": 0.07973971545163781,
+            "hit_rate": 0.1332713042526408,
+            "map": 0.07813794172914929,
+            "ndcg": 0.09177495448556616,
+            "precision": 0.026654260850532345,
+            "recall": 0.1332713042526408
+          }
+        },
+        "short_recommendation_lists_at_max_k": 0,
+        "targets_outside_training_catalog": 21,
+        "users": 73084,
+        "users_with_unreachable_targets": 21
+      }
+    },
+    "ownership": {
+      "validation": {
+        "held_out_positives": 73084,
+        "metrics": {
+          "10": {
+            "coverage": 0.16113378184625565,
+            "hit_rate": 0.1415904986043457,
+            "map": 0.06183141729499377,
+            "ndcg": 0.08041436559226994,
+            "precision": 0.01415904986043668,
+            "recall": 0.1415904986043457
+          },
+          "20": {
+            "coverage": 0.2210948126907099,
+            "hit_rate": 0.2003174429423677,
+            "map": 0.06586257966523479,
+            "ndcg": 0.09520671599894734,
+            "precision": 0.01001587214711677,
+            "recall": 0.2003174429423677
+          },
+          "5": {
+            "coverage": 0.1155472225285835,
+            "hit_rate": 0.09665590279678178,
+            "map": 0.05594658201521536,
+            "ndcg": 0.06599583240272748,
+            "precision": 0.019331180559358875,
+            "recall": 0.09665590279678178
+          }
+        },
+        "short_recommendation_lists_at_max_k": 0,
+        "targets_outside_training_catalog": 21,
+        "users": 73084,
+        "users_with_unreachable_targets": 21
+      }
+    },
+    "played": {
+      "test": {
+        "held_out_positives": 73084,
+        "metrics": {
+          "10": {
+            "coverage": 0.11576780265431418,
+            "hit_rate": 0.18839964971813256,
+            "map": 0.0878693021641543,
+            "ndcg": 0.11144331183879508,
+            "precision": 0.01883996497181111,
+            "recall": 0.18839964971813256
+          },
+          "20": {
+            "coverage": 0.16308223962354326,
+            "hit_rate": 0.25842865743527993,
+            "map": 0.0926561142331616,
+            "ndcg": 0.12905738542309672,
+            "precision": 0.01292143287175974,
+            "recall": 0.25842865743527993
+          },
+          "5": {
+            "coverage": 0.08231315025182898,
+            "hit_rate": 0.13603524711291118,
+            "map": 0.08097873679601321,
+            "ndcg": 0.09460868776802549,
+            "precision": 0.027207049422586543,
+            "recall": 0.13603524711291118
+          }
+        },
+        "short_recommendation_lists_at_max_k": 0,
+        "targets_outside_training_catalog": 23,
+        "users": 73084,
+        "users_with_unreachable_targets": 23
+      },
+      "validation": {
+        "held_out_positives": 73084,
+        "metrics": {
+          "10": {
+            "coverage": 0.11576780265431418,
+            "hit_rate": 0.18963110940835204,
+            "map": 0.08619043383868663,
+            "ndcg": 0.11040915480975681,
+            "precision": 0.018963110940832945,
+            "recall": 0.18963110940835204
+          },
+          "20": {
+            "coverage": 0.16308223962354326,
+            "hit_rate": 0.257949756444639,
+            "map": 0.09084237912385934,
+            "ndcg": 0.1275708183135511,
+            "precision": 0.012897487822227717,
+            "recall": 0.257949756444639
+          },
+          "5": {
+            "coverage": 0.08231315025182898,
+            "hit_rate": 0.13422910623392262,
+            "map": 0.0788421542334821,
+            "ndcg": 0.09253860676447882,
+            "precision": 0.02684582124678875,
+            "recall": 0.13422910623392262
+          }
+        },
+        "short_recommendation_lists_at_max_k": 0,
+        "targets_outside_training_catalog": 21,
+        "users": 73084,
+        "users_with_unreachable_targets": 21
+      }
+    },
+    "player_count": {
+      "test": {
+        "held_out_positives": 73084,
+        "metrics": {
+          "10": {
+            "coverage": 0.009154075217822874,
+            "hit_rate": 0.18147610968200975,
+            "map": 0.10232453762706512,
+            "ndcg": 0.12095039090733199,
+            "precision": 0.01814761096819946,
+            "recall": 0.18147610968200975
+          },
+          "20": {
+            "coverage": 0.016800852909819492,
+            "hit_rate": 0.23795906080674292,
+            "map": 0.10613642211068916,
+            "ndcg": 0.1350968245588288,
+            "precision": 0.01189795304033382,
+            "recall": 0.23795906080674292
+          },
+          "5": {
+            "coverage": 0.005257159663247675,
+            "hit_rate": 0.14298615291992775,
+            "map": 0.09720572674365278,
+            "ndcg": 0.10852165308991721,
+            "precision": 0.02859723058398952,
+            "recall": 0.14298615291992775
+          }
+        },
+        "short_recommendation_lists_at_max_k": 0,
+        "targets_outside_training_catalog": 23,
+        "users": 73084,
+        "users_with_unreachable_targets": 23
+      },
+      "validation": {
+        "held_out_positives": 73084,
+        "metrics": {
+          "10": {
+            "coverage": 0.009154075217822874,
+            "hit_rate": 0.18257074051776037,
+            "map": 0.10166788400909336,
+            "ndcg": 0.12071611397151585,
+            "precision": 0.018257074051774423,
+            "recall": 0.18257074051776037
+          },
+          "20": {
+            "coverage": 0.016800852909819492,
+            "hit_rate": 0.23969678725849708,
+            "map": 0.10550415994519574,
+            "ndcg": 0.13499900984618257,
+            "precision": 0.011984839362921449,
+            "recall": 0.23969678725849708
+          },
+          "5": {
+            "coverage": 0.005257159663247675,
+            "hit_rate": 0.14306825023260905,
+            "map": 0.09643081933117778,
+            "ndcg": 0.10797795096246682,
+            "precision": 0.028613650046525767,
+            "recall": 0.14306825023260905
+          }
+        },
+        "short_recommendation_lists_at_max_k": 0,
+        "targets_outside_training_catalog": 21,
+        "users": 73084,
+        "users_with_unreachable_targets": 21
+      }
+    }
+  },
+  "schema_version": 1,
+  "selected_model_sha256": "5bf03d2d2975df9c99cb5cbe95466ae88d59925678a3a5d949237f86ae0d103c",
+  "selection": {
+    "k": 10,
+    "metric": "ndcg",
+    "signal": "played",
+    "stage": "validation",
+    "tie_order": [
+      "ownership",
+      "played",
+      "log_playtime"
+    ]
+  },
+  "settings": {
+    "artifact_path": "artifacts/models/item_similarity.npz",
+    "block_size": 128,
+    "metrics_path": "artifacts/metrics/item_similarity.json",
+    "neighbors": 100,
+    "selection_k": 10,
+    "selection_metric": "ndcg",
+    "signals": [
+      "ownership",
+      "played",
+      "log_playtime"
+    ]
+  },
+  "source_provenance": {
+    "manifest_verified": true,
+    "partitions": [
+      "0",
+      "20000",
+      "39935",
+      "59526"
+    ],
+    "repo_id": "steamgamerecommender/data_files_public",
+    "revision": "d31fadbdcea69f26d3a3a6515607be1a23293303",
+    "source_sha256": {
+      "0/friends.csv": "ed754986823266a9b4fd0a22bab83a180672cbeb86cb75fa626659c605a06018",
+      "0/games.csv": "d10f8eff3b7c9d6f47a1c6d60ea6400dad23c61488a250013eec06cf59c9b133",
+      "0/users.csv": "9766ff12dd443cc22094b70560e4a2ea26618b2e1fe016aeb444b9af3d0e3b10",
+      "0/users_games.csv": "b7b89486dad0c4aedf6e15add123008e27291dfa8001df0bd43a764ff4f64acf",
+      "20000/friends.csv": "c7ab6a1fa4bb76ae0d3b10529ff8d477d1be7e1e5b52e12b73d388c58837b855",
+      "20000/games.csv": "1c39c8d3f9e3cf681f181c8a062e49a20f12895d3e3c19e48a578641bf60edd9",
+      "20000/users.csv": "fa269d34dc89a276f386d4d74cf617fabe7c8a102098f71d02f58da9edcd758c",
+      "20000/users_games.csv": "33a1f2489401fc25e86d1fd6dfa7729898a4581f71a6befbbb5239bebdf03045",
+      "39935/friends.csv": "1c95e68d3307805e885c49bafe6c68bfa09f30dac3465a6a40394667cbab7fa0",
+      "39935/games.csv": "5d6bdb104d65e014cef02edf5e22ce35d1520a1a5f6f345a42c0683046c32d52",
+      "39935/users.csv": "b364384c742d0acddf7f9ee36ac07d9d6da06f3cb89c660d950bfeedc4c8904b",
+      "39935/users_games.csv": "35900e03f2bdeb1d281a7d342d6b937a6a7aa8c681ed965924a158e979ab2817",
+      "59526/friends.csv": "0a2c7089227c07e6dfc7b43ba5c7bb22ce50d97da283a0408271a72252dee229",
+      "59526/games.csv": "13313b169257e4830e1dc943d0240f0bb706003fdd503c07da372b163f9eb8a1",
+      "59526/users.csv": "fad337f5bdf8905fa93e55abe28b44585b427a0e32040987af33ff70785d662e",
+      "59526/users_games.csv": "333c6f00bfa48dd5c07a6b45d1d0e64b0124a1b32722bcd905a55329a84410a5"
+    }
+  },
+  "split_counts": {
+    "eligible_users": 73084,
+    "observed_engaged": 13027800,
+    "observed_owned": 24178672,
+    "targets_outside_training_catalog": [
+      {
+        "stage": "test",
+        "targets": 23
+      },
+      {
+        "stage": "validation",
+        "targets": 21
+      }
+    ],
+    "test_positives": 73084,
+    "train_engaged": 12881632,
+    "train_owned": 24032504,
+    "training_catalog_items": 27201,
+    "training_users_below_catalog_positive_minimum": 1,
+    "validation_positives": 73084
+  },
+  "split_manifest_sha256": "7859e5d289220d762439dd76c908e0483433a01e5c604aea4a6888575d382915",
+  "split_settings": {
+    "min_item_train_users": 5,
+    "min_train_engaged": 3,
+    "min_user_engaged": 5,
+    "random_state": 42,
+    "test_items": 1,
+    "validation_items": 1
+  },
+  "training_refit_for_test": false,
+  "zero_score_fallback": "ascending eligible app ID"
+}

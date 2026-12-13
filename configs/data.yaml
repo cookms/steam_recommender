@@ -3,3 +3,32 @@ data:
   interim_dir: data/interim
   processed_dir: data/processed
   sample_dir: data/sample
+
+# Paths are relative to the repository root. Empty partitions means all files.
+dataset:
+  repo_id: steamgamerecommender/data_files_public
+  revision: d31fadbdcea69f26d3a3a6515607be1a23293303
+  raw_dir: data/raw/ownership
+  partitions: []
+  max_workers: 4
+
+sampling:
+  output_dir: data/sample/ownership_preview
+  rows_per_file: 1000
+  method: first
+  seed: 42
+  partitions: []
+
+audit:
+  output_dir: reports/data_audit
+  memory_limit: 2GB
+  user_minimums: [3, 5, 10]
+  item_minimums: [5, 10, 25, 50]
+  # Descriptive bins only; no positive-label cutoff is selected here.
+  low_playtime_minutes: 60
+  high_playtime_minutes: 600
+  coefficient_scenarios:
+    - {alpha: 0.5, beta: 1.0, gamma: 0.0}
+    - {alpha: 1.0, beta: 1.0, gamma: 0.0}
+    - {alpha: 1.0, beta: 1.0, gamma: 0.5}
+    - {alpha: 1.0, beta: 1.0, gamma: 1.0}

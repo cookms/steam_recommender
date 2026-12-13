@@ -1,3 +1,8 @@
 model:
-  # Reserved for later modeling passes.
-  type: null
+  type: popularity
+  popularity_modes: [player_count, owner_count, total_playtime, recent_playtime]
+  # Select on validation NDCG@10 only; configured order breaks validation-score ties.
+  selection_metric: ndcg
+  selection_k: 10
+  artifact_path: artifacts/models/popularity.json
+  metrics_path: artifacts/metrics/popularity.json

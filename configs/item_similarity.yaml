@@ -1,0 +1,8 @@
+item_similarity:
+  signals: [ownership, played, log_playtime]
+  neighbors: 100
+  block_size: 128
+  selection_metric: ndcg
+  selection_k: 10
+  artifact_path: artifacts/models/item_similarity.npz
+  metrics_path: artifacts/metrics/item_similarity.json

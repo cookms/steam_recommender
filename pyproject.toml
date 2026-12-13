@@ -19,6 +19,8 @@ dependencies = [
   "pydantic>=2.5",
   "PyYAML>=6.0",
   "matplotlib>=3.8",
+  "huggingface_hub>=0.26,<2",
+  "duckdb>=1.1,<2",
 ]
 
 [project.optional-dependencies]

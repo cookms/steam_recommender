@@ -30,6 +30,9 @@ data/processed/**
 !data/processed/.gitkeep
 !data/sample/**
 
+# Generated source previews and reports can contain user-level records.
+data/sample/ownership_preview/
+
 # Generated artifacts
 artifacts/models/**
 artifacts/mappings/**
